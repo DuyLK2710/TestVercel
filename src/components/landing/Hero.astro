@@ -1,65 +1,89 @@
----
-const featuresList = [
-  {
-    title: "Build AI Agent Platform",
-    description: "Build and Manage multi-agent AI systems tailored to your business needs.",
-  },
-  {
-    title: "On-Premise LLM Models",
-    description:
-      "Deploy a custom LLM model like ChatGPT securely within your business infrastructure.",
-  },
-  {
-    title: "AI Engineer Services",
-    description:
-      "Full-stack AI support from data, prompt to software engineering.",
-  },
-];
----
+<section class="overflow-hidden bg-[url('/bgaiservice.jpg')] bg-cover bg-center bg-no-repeat">
+  <div class="max-w-7xl mx-auto px-6 lg:px-12 py-16 relative">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-start">
+      <!-- LEFT -->
+      <div class="lg:pr-12">
+        <h1 class="mt-6 text-left text-[48px] leading-[1.02] font-Agent tracking-tight">
+          <span class="block text-[#2d9cff]">Giải pháp quản lý</span>
+          <span class="block text-[#0b1720] text-[48px] font-Agent">hội thoại đa kênh toàn diện</span>
+        </h1>
 
-<section class="overflow-hidden bg-[url('/bg-payment.jpeg')] bg-cover bg-center bg-no-repeat">
-  <div class="pt-10 mx-auto relative">
-    <div class="text-center mx-auto lg:text-balance">
-      <p class="text-sm leading-normal font-bold uppercase text-accent-600">
-        ai agent platform
-      </p>
-      <h2
-        class="text-xl/snug leading-tight tracking-tight sm:text-6xl/snug md:text-6xl/snug capitalize lg:text-6xl/snug mt-3 font-semibold text-base-900">
-        Build Production - Agentic AI Solutions
-      </h2>
-      <p class="text-base leading-normal mt-4 text-base-500 font-medium">
-       Enterprise AI offerings, a powerful agent platform, and the no-code tools to get value from AI.
-      </p>
-      <div
-        class="flex flex-wrap items-center gap-2 justify-center mx-auto mt-12">
-        <a
-          href="https://www.arrowhitech.com/contact-us/"
-          class="flex items-center justify-center transition-all duration-200 focus:ring-2 focus:outline-none text-base-500 bg-white hover:text-accent-500 ring-1 ring-base-200 focus:ring-accent-500 h-9 px-4 py-2 text-sm font-medium rounded-md">
-          Contact Us
-        </a>
-        <a
-          href="https://app.oriagent.com/signin"
-          class="flex items-center justify-center transition-all duration-200 focus:ring-2 focus:outline-none text-white bg-accent-600 hover:bg-accent-700 focus:ring-accent-500/50 h-9 px-4 py-2 text-sm font-medium rounded-md">
-          Platform Demo
-        </a>
+        <p class="mt-6 text-left max-w-2xl text-lg text-gray-600 leading-relaxed">
+          Hợp nhất mọi cuộc hội thoại khách hàng từ các kênh khác nhau trên một nền tảng duy nhất. Nâng cao hiệu suất và thúc đẩy tăng trưởng nhờ quản lý hội thoại thông minh.
+        </p>
+
+        <div class="mt-8 flex items-center gap-4">
+          <a href="#demo" class="inline-flex items-center justify-center rounded-full px-6 py-3 text-lg font-medium text-[#1473e6] bg-white ring-2 ring-[#1473e6] hover:shadow-md transition">
+            Đặt lịch demo
+          </a>
+
+          <a href="#start" class="inline-flex items-center gap-4 rounded-full bg-gradient-to-r from-[#1473e6] to-[#2ea0ff] text-white px-6 py-3 text-lg font-semibold shadow-lg">
+            <span>Dùng thử ngay</span>
+            <span class="w-9 h-9 flex items-center justify-center rounded-full bg-white/20 border border-white/30">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="opacity-95">
+                <path d="M5 12h14M13 5l6 7-6 7" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <!-- RIGHT - orbit artwork -->
+      <div class="relative w-full flex justify-center lg:justify-end mt-6 lg:mt-0">
+        <div class="mt-12 max-w-6xl mx-auto">
+          <img src="/dashboard2.png" alt="Ảnh giao diện dashboard" class="w-full rounded-2xl shadow-xl" />
+        </div>
       </div>
     </div>
-    <dl
-      class="lg:gap-x-8 lg:grid-cols-3 max-w-4xl mt-8 mx-auto sm:gap-x-6 sm:gap-y-12 sm:grid sm:grid-cols-2 sm:space-y-0 space-y-6 text-center text-sm items-start">
-      {
-        featuresList.map(({ title, description }) => (
-          <div class="text-base-500 lg:text-balance">
-            <strong class="text-base-700">{title}</strong> ━ {description}
-          </div>
-        ))
-      }
-    </dl>
-    <div class="relative w-full mx-auto max-w-7xl items-center py-12 pb-12">
-      <img
-        alt="#_"
-        class="relative w-full "
-        src="/dashboard2.png"
-      />
+  </div>
+  <div class="py-20 max-w-9xl mx-auto text-center">
+    <!-- Tiêu đề -->
+    <h3 class="text-xl md:text-xl text-blue-600 font-Agent flex items-center justify-center gap-2 text-sm uppercase">
+      <span>🎯</span> KHÁCH HÀNG CỦA CHÚNG TÔI
+    </h3>
+    <h2 class="text-2xl md:text-2xl text-gray-700 mt-2">
+      ĐƯỢC HƠN 260.000+ DOANH NGHIỆP TRÊN TOÀN THẾ GIỚI TIN DÙNG
+    </h2>
+
+    <!-- Logo -->
+    <div class="flex flex-wrap justify-center gap-4 mt-10">
+      <!-- Một ô -->
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <img src="logomg-04.png" class="h-12 mx-auto" alt="Logo 1" />
+      </div>
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <img src="ladipage.png" class="h-12 mx-auto" alt="Logo 1" />
+      </div>
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <img src="misa.png" class="h-12 mx-auto" alt="Logo 1" />
+      </div>
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <img src="logomg-03.png" class="h-12 mx-auto" alt="Logo 1" />
+      </div>
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <img src="pancake.png" class="h-12 mx-auto" alt="Logo 1" />
+      </div>
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <img src="haravan.png" class="h-12 mx-auto" alt="Logo 1" />
+      </div>
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <img src="logomg-04.png" class="h-12 mx-auto" alt="Logo 1" />
+      </div>
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <img src="logomg-04.png" class="h-12 mx-auto" alt="Logo 1" />
+      </div>
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <img src="logomg-04.png" class="h-12 mx-auto" alt="Logo 1" />
+      </div>
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <img src="logomg-04.png" class="h-12 mx-auto" alt="Logo 1" />
+      </div>
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <img src="logomg-04.png" class="h-12 mx-auto" alt="Logo 1" />
+      </div>
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <img src="logomg-04.png" class="h-12 mx-auto" alt="Logo 1" />
+      </div>
     </div>
   </div>
 </section>

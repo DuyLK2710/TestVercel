@@ -1,0 +1,60 @@
+---
+const cards = [
+  {
+    id: "pancake",
+    icon: "/logomg-03.png",
+    eyebrow: "Bảng giá gói cước Pancake",
+    title: "14 ngày dùng thử",
+    subtitle: "Chỉ từ 3000₫/ngày. Linh hoạt phù hợp với mọi loại hình doanh nghiệp",
+    gradient: "bg-gradient-to-r from-[#E6F7FF] via-[#F3FEFF] to-[#E9FBF1]",
+    border: "border-sky-100",
+  },
+  {
+    id: "whatsapp",
+    icon: "/logomg-03.png",
+    eyebrow: "Bảng giá tin nhắn WhatsApp",
+    title: "Chỉ từ 65đ",
+    subtitle: "Phí gửi tin từ Meta cho WhatsApp Business và phí duy trì hệ thống Pancake",
+    gradient: "bg-gradient-to-r from-[#F2FDE6] via-[#F7FEF0] to-[#F0FFF5]",
+    border: "border-green-100",
+  },
+];
+---
+<section class="py-16 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+    <!-- Header -->
+    <div class="text-center mb-10">
+      <h2 class="text-3xl md:text-4xl font-semibold text-slate-900">Tìm hiểu bảng giá của chúng tôi</h2>
+      <p class="mt-3 text-slate-600 font-semibold max-w-2xl mx-auto">
+        Từ doanh nghiệp vừa và nhỏ cho đến tập đoàn lớn, chúng tôi luôn có giải pháp phù hợp với mọi loại hình doanh nghiệp
+      </p>
+    </div>
+
+    <!-- Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+      {cards.map((c) => (
+        <a
+          href={c.href}
+          class={`group relative rounded-2xl p-8 flex gap-6 items-start border ${c.border} ${c.gradient} shadow-sm hover:shadow-lg hover:scale-[1.02] transition-all`}
+          aria-labelledby={c.id}
+        >
+          {/* Icon */}
+          <div class="flex-shrink-0">
+            <div class="w-14 h-14 rounded-lg bg-white/80 grid place-items-center shadow-sm group-hover:scale-110 transition">
+              <img src={c.icon} alt={c.eyebrow} class="w-8 h-8 object-contain" />
+            </div>
+          </div>
+
+          {/* Content */}
+          <div class="flex-1">
+            <div class="text-sm text-slate-700 font-medium mb-2">{c.eyebrow}</div>
+            <h3 id={c.id} class="text-2xl md:text-3xl font-semibold text-slate-900 leading-tight mb-3">
+              {c.title}
+            </h3>
+            <p class="text-slate-600">{c.subtitle}</p>
+          </div>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>

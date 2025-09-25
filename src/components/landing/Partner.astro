@@ -1,0 +1,313 @@
+<section py-64 text-center>
+  <div
+    class="mx-auto w-full lg:px-24 max-w-7xl md:px-12 items-center px-8 py-24">
+    <div class="max-w-3xl text-center mx-auto">
+        <!-- Tiêu đề nhỏ trên cùng -->
+        <p class="text-sm leading-normal font-bold uppercase text-accent-600">
+            Xây dựng AI Agent no-code
+        </p>
+
+        <!-- Tiêu đề chính -->
+        <h2
+            class="text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight text-base-900 mt-6">
+            Nhận Tiền. 20% Mỗi Giao Dịch
+        </h2>
+
+        <!-- Subheading -->
+        <p class="text-xl leading-normal mt-6 text-base-700 font-semibold">
+            Trở Thành Đối Tác Của Chúng Tôi Ngay Hôm Nay.
+        </p>
+
+        <!-- Mô tả -->
+        <p class="text-base leading-relaxed mt-4 text-base-500">
+            Giới thiệu Dịch vụ AI Agent của chúng tôi cho bạn bè hoặc khách hàng của bạn và <br>
+            <span class="font-semibold text-base-700">kiếm thêm thu nhập.</span>
+        </p>
+
+        <!-- Nút CTA -->
+        <div class="mt-8">
+            <a
+            href="#"
+            class="px-8 py-4 bg-black text-white rounded-lg font-semibold text-lg hover:bg-base-800 transition">
+            THAM GIA CHƯƠNG TRÌNH TIẾP THỊ LIÊN KẾT
+            </a>
+        </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-64">
+  <div class="max-w-5xl mx-auto px-4 text-center">
+    <!-- Tiêu đề -->
+    <h2 class="text-3xl md:text-4xl font-semibold text-gray-900">
+      Thu Nhập Tiềm Năng
+    </h2>
+    <p class="text-gray-500 mt-2">
+      (Giả định 10 đơn hàng bổ sung/tháng)
+    </p>
+
+    <!-- Tabs -->
+    <div x-data="{ tab: '3' }" class="space-y-8 mt-9">
+        <!-- Nút chọn -->
+        <div class="inline-flex rounded-lg bg-gray-100 p-1">
+          <button 
+            @click="tab = '3'" 
+            :class="tab === '3' ? 'bg-gray-900 text-white' : 'text-black'" 
+            class="px-4 py-2 rounded-md font-medium transition">
+            3 Tháng
+          </button>
+          <button 
+            @click="tab = '6'" 
+            :class="tab === '6' ? 'bg-gray-900 text-white' : 'text-black'" 
+            class="px-4 py-2 rounded-md font-medium transition">
+            6 Tháng
+          </button>
+          <button 
+            @click="tab = '12'" 
+            :class="tab === '12' ? 'bg-gray-900 text-white' : 'text-black'" 
+            class="px-4 py-2 rounded-md font-medium transition">
+            12 Tháng
+          </button>
+        </div>
+
+        <!-- Bảng 3 tháng -->
+        <div x-show="tab === '3'">
+            <div class="mt-8 overflow-x-auto">
+                <div class="bg-gray-900 text-white rounded-2xl overflow-hidden">
+                    <table class="w-full table-fixed text-left">
+                    <thead>
+                        <tr class="text-gray-300 text-sm">
+                        <th class="px-6 py-4 w-1/5">Gói</th>
+                        <th class="px-6 py-4 w-1/5">Thanh toán</th>
+                        <th class="px-6 py-4 w-1/5">Hoa hồng/hợp đồng</th>
+                        <th class="px-6 py-4 w-1/5">Hoa hồng theo tháng</th>
+                        <th class="px-6 py-4 w-1/5">Hoa hồng 1 năm</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-700">
+                        <!-- Row 1 -->
+                        <tr>
+                        <td class="px-6 py-4">
+                            <div class="font-semibold">Gói Cá Nhân</div>
+                            <div class="text-sm text-gray-400">Dành cho cá nhân</div>
+                        </td>
+                        <td class="px-6 py-4">600,000đ
+                        <td class="px-6 py-4">180,000đ</td>
+                        <td class="px-6 py-4">1,800,000đ <span class="text-xs text-gray-400">(10 đơn/tháng)</span></td>
+                        <td class="px-6 py-4 font-bold">21,600,000đ <span class="text-sm text-gray-400">/năm</span></td>
+                        </tr>
+                        <!-- Row 2 -->
+                        <tr>
+                        <td class="px-6 py-4">
+                            <div class="font-semibold">Gói Doanh Nghiệp</div>
+                            <div class="text-sm text-gray-400">Dành cho doanh nghiệp</div>
+                        </td>
+                        <td class="px-6 py-4">7,107,000đ</td>
+                        <td class="px-6 py-4">2,132,100đ</td>
+                        <td class="px-6 py-4">21,321,000đ <span class="text-xs text-gray-400">(10 đơn/tháng)</span></td>
+                        <td class="px-6 py-4 font-bold">255,852,000đ <span class="text-sm text-gray-400">/năm</span></td>
+                        </tr>
+                        <!-- Row 3 -->
+                        <tr>
+                        <td class="px-6 py-4">
+                            <div class="font-semibold">Gói Tập Đoàn</div>
+                            <div class="text-sm text-gray-400">Dành cho tập đoàn</div>
+                        </td>
+                        <td class="px-6 py-4">15,000,000đ</td>
+                        <td class="px-6 py-4">4,500,000đ</td>
+                        <td class="px-6 py-4">45,000,000đ <span class="text-xs text-gray-400">(10 đơn/tháng)</span></td>
+                        <td class="px-6 py-4 font-bold">540,000,000đ <span class="text-sm text-gray-400">/năm</span></td>
+                        </tr>
+                    </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- Chú thích -->
+            <p class="text-gray-500 text-sm mt-4">
+            * Hoa hồng/hợp đồng là 30% của giá trị hợp đồng. Hoa hồng theo tháng dựa trên giả định bán thêm 10 đơn hàng mỗi tháng. 
+            Hoa hồng 1 năm là tổng hoa hồng cho 12 tháng.
+            </p>
+        </div>
+
+        <!-- Bảng 6 tháng -->
+        <div x-show="tab === '6'">
+            <div class="mt-8 overflow-x-auto">
+                <div class="bg-gray-900 text-white rounded-2xl overflow-hidden">
+                    <table class="w-full table-fixed text-left">
+                    <thead>
+                        <tr class="text-gray-300 text-sm">
+                        <th class="px-6 py-4 w-1/5">Gói</th>
+                        <th class="px-6 py-4 w-1/5">Thanh toán</th>
+                        <th class="px-6 py-4 w-1/5">Hoa hồng/hợp đồng</th>
+                        <th class="px-6 py-4 w-1/5">Hoa hồng theo tháng</th>
+                        <th class="px-6 py-4 w-1/5">Hoa hồng 1 năm</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-700">
+                        <!-- Row 1 -->
+                        <tr>
+                        <td class="px-6 py-4">
+                            <div class="font-semibold">Gói Cá Nhân</div>
+                            <div class="text-sm text-gray-400">Dành cho cá nhân</div>
+                        </td>
+                        <td class="px-6 py-4">1,200,000đ</td>
+                        <td class="px-6 py-4">360,000đ</td>
+                        <td class="px-6 py-4">3,600,000đ <span class="text-xs text-gray-400">(10 đơn/tháng)</span></td>
+                        <td class="px-6 py-4 font-bold">43,200,000đ <span class="text-sm text-gray-400">/năm</span></td>
+                        </tr>
+                        <!-- Row 2 -->
+                        <tr>
+                        <td class="px-6 py-4">
+                            <div class="font-semibold">Gói Doanh Nghiệp</div>
+                            <div class="text-sm text-gray-400">Dành cho doanh nghiệp</div>
+                        </td>
+                        <td class="px-6 py-4">14,214,000đ</td>
+                        <td class="px-6 py-4">4,264,200đ</td>
+                        <td class="px-6 py-4">42,642,000đ <span class="text-xs text-gray-400">(10 đơn/tháng)</span></td>
+                        <td class="px-6 py-4 font-bold">511,704,000đ <span class="text-sm text-gray-400">/năm</span></td>
+                        </tr>
+                        <!-- Row 3 -->
+                        <tr>
+                        <td class="px-6 py-4">
+                            <div class="font-semibold">Gói Tập Đoàn</div>
+                            <div class="text-sm text-gray-400">Dành cho tập đoàn</div>
+                        </td>
+                        <td class="px-6 py-4">30,000,000đ</td>
+                        <td class="px-6 py-4">9,000,000đ</td>
+                        <td class="px-6 py-4">90,000,000đ <span class="text-xs text-gray-400">(10 đơn/tháng)</span></td>
+                        <td class="px-6 py-4 font-bold">1,080,000,000đ <span class="text-sm text-gray-400">/năm</span></td>
+                        </tr>
+                    </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- Chú thích -->
+            <p class="text-gray-500 text-sm mt-4">
+            * Hoa hồng/hợp đồng là 30% của giá trị hợp đồng. Hoa hồng theo tháng dựa trên giả định bán thêm 10 đơn hàng mỗi tháng. 
+            Hoa hồng 1 năm là tổng hoa hồng cho 12 tháng.
+            </p>
+        </div>
+
+        <!-- Bảng 12 tháng -->
+        <div x-show="tab === '12'">
+            <div class="mt-8 overflow-x-auto">
+                <div class="bg-gray-900 text-white rounded-2xl overflow-hidden">
+                    <table class="w-full table-fixed text-left">
+                    <thead>
+                        <tr class="text-gray-300 text-sm">
+                        <th class="px-6 py-4 w-1/5">Gói</th>
+                        <th class="px-6 py-4 w-1/5">Thanh toán</th>
+                        <th class="px-6 py-4 w-1/5">Hoa hồng/hợp đồng</th>
+                        <th class="px-6 py-4 w-1/5">Hoa hồng theo tháng</th>
+                        <th class="px-6 py-4 w-1/5">Hoa hồng 1 năm</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-700">
+                        <!-- Row 1 -->
+                        <tr>
+                        <td class="px-6 py-4">
+                            <div class="font-semibold">Gói Cá Nhân</div>
+                            <div class="text-sm text-gray-400">Dành cho cá nhân</div>
+                        </td>
+                        <td class="px-6 py-4">2,400,000đ</td>
+                        <td class="px-6 py-4">720,000đ</td>
+                        <td class="px-6 py-4">7,200,000đ <span class="text-xs text-gray-400">(10 đơn/tháng)</span></td>
+                        <td class="px-6 py-4 font-bold">86,400,000đ <span class="text-sm text-gray-400">/năm</span></td>
+                        </tr>
+                        <!-- Row 2 -->
+                        <tr>
+                        <td class="px-6 py-4">
+                            <div class="font-semibold">Gói Doanh Nghiệp</div>
+                            <div class="text-sm text-gray-400">Dành cho doanh nghiệp</div>
+                        </td>
+                        <td class="px-6 py-4">28,428,000đ</td>
+                        <td class="px-6 py-4">8,528,400đ</td>
+                        <td class="px-6 py-4">85,284,000đ <span class="text-xs text-gray-400">(10 đơn/tháng)</span></td>
+                        <td class="px-6 py-4 font-bold">1,023,408,000đ <span class="text-sm text-gray-400">/năm</span></td>
+                        </tr>
+                        <!-- Row 3 -->
+                        <tr>
+                        <td class="px-6 py-4">
+                            <div class="font-semibold">Gói Tập Đoàn</div>
+                            <div class="text-sm text-gray-400">Dành cho tập đoàn</div>
+                        </td>
+                        <td class="px-6 py-4">60,000,000đ</td>
+                        <td class="px-6 py-4">18,000,000đ</td>
+                        <td class="px-6 py-4">180,000,000đ <span class="text-xs text-gray-400">(10 đơn/tháng)</span></td>
+                        <td class="px-6 py-4 font-bold">2,160,000,000đ <span class="text-sm text-gray-400">/năm</span></td>
+                        </tr>
+                    </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- Chú thích -->
+            <p class="text-gray-500 text-sm mt-4">
+            * Hoa hồng/hợp đồng là 30% của giá trị hợp đồng. Hoa hồng theo tháng dựa trên giả định bán thêm 10 đơn hàng mỗi tháng. 
+            Hoa hồng 1 năm là tổng hoa hồng cho 12 tháng.
+            </p>
+        </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-20">
+  <div class="max-w-6xl mx-auto px-4 text-center">
+    <!-- Tiêu đề -->
+    <h2 class="text-3xl md:text-4xl font-semibold text-gray-900">
+      Kiếm tiền với Chatx. Trở thành đối tác liên kết của chúng tôi.
+    </h2>
+    <p class="text-gray-600 mt-3 text-lg">
+      Trợ lý AI Agent của chúng tôi có thể được tùy chỉnh cho bất kỳ ngành nào <br>
+      chỉ trong 5 phút!
+    </p>
+
+    <!-- Các ngành -->
+    <div class="flex flex-wrap justify-center gap-4 mt-10">
+      <!-- Một ô -->
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <span>🩺</span> <span>Y tế</span>
+      </div>
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <span>🏦</span> <span>Tài chính</span>
+      </div>
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <span>🎓</span> <span>Giáo dục</span>
+      </div>
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <span>🛍️</span> <span>Bán lẻ</span>
+      </div>
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <span>🏨</span> <span>Khách sạn</span>
+      </div>
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <span>🏢</span> <span>Bất động sản</span>
+      </div>
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <span>💼</span> <span>Tư vấn</span>
+      </div>
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <span>🚗</span> <span>Ô tô</span>
+      </div>
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <span>🎬</span> <span>Giải trí</span>
+      </div>
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <span>🍽️</span> <span>Ẩm thực</span>
+      </div>
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <span>💪</span> <span>Thể dục & Sức khỏe</span>
+      </div>
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <span>🛒</span> <span>Thương mại điện tử</span>
+      </div>
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <span>🚚</span> <span>Vận tải</span>
+      </div>
+      <div class="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-lg text-gray-700 hover:bg-gray-100 cursor-pointer">
+        <span>⚖️</span> <span>Pháp lý</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+

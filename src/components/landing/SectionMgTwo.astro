@@ -1,0 +1,77 @@
+---
+const categories = [
+  {
+    icon: "🛒",
+    title: "Thương mại điện tử",
+    desc: "Giải pháp toàn diện giúp tự động hóa vận hành, đơn giản hóa xử lý đơn hàng và tăng trưởng bền vững.",
+    img: "/departments-5.jpg",
+    color: "from-blue-100 to-blue-50"
+  },
+  {
+    icon: "👗",
+    title: "Ngành thời trang",
+    desc: "Hỗ trợ doanh nghiệp thời trang tự động hóa quy trình vận hành từ thiết kế đến bán hàng.",
+    img: "/departments-5.jpg",
+    color: "from-blue-100 to-blue-50"
+  },
+  {
+    icon: "🎓",
+    title: "Ngành công nghệ giáo dục",
+    desc: "Tự động hoá quy trình quản lý và vận hành cho doanh nghiệp giáo dục.",
+    img: "/departments-5.jpg",
+    color: "from-blue-100 to-blue-50"
+  },
+  {
+    icon: "⚙️",
+    title: "Ngành dịch vụ",
+    desc: "Giải pháp tối ưu hóa quy trình vận hành cho doanh nghiệp dịch vụ chuyên nghiệp.",
+    img: "/departments-5.jpg",
+    color: "from-blue-100 to-blue-50"
+  },
+  {
+    icon: "💄",
+    title: "Ngành làm đẹp",
+    desc: "Các giải pháp chuyên biệt cho ngành làm đẹp, tối ưu từ đặt lịch hẹn đến chăm sóc khách hàng.",
+    img: "/departments-5.jpg",
+    color: "from-blue-100 to-blue-50"
+  },
+];
+---
+
+<section class="overflow-hidden bg-[url('/bgai.jpeg')] bg-cover bg-center bg-no-repeat py-16 px-12 text-center">
+  <!-- Tiêu đề -->
+  <p class="text-xl md:text-xl text-blue-600 font-Agent flex items-center justify-center gap-2 text-sm uppercase">
+    💬 GIẢI PHÁP KINH DOANH HỘI THOẠI TOÀN DIỆN
+  </p>
+  <h2 class="mt-4 text-3xl font-semibold mb-4">
+    Phát triển doanh nghiệp bền vững từ trải nghiệm khách hàng xuất sắc
+  </h2>
+  <p class="text-gray-600 max-w-3xl mx-auto mb-12">
+    Kết nối, chăm sóc và quản lý khách hàng hiệu quả trên mọi nền tảng,
+    tất cả trên một hệ thống quản lý hội thoại đa kênh hợp nhất.
+  </p>
+
+  <!-- Grid danh mục -->
+  <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6 px-6">
+    {categories.map((cat) => (
+      <div
+        class={`rounded-2xl shadow-sm bg-gradient-to-b ${cat.color} p-4 flex flex-col justify-between`}
+      >
+        <div class="text-left">
+          <div class="text-xl mb-2">{cat.icon} {cat.title}</div>
+          <p class="text-gray-700 text-sm">{cat.desc}</p>
+        </div>
+        <img
+          src={cat.img}
+          alt={cat.title}
+          class="rounded-lg mt-4"
+        />
+      </div>
+    ))}
+  </div>
+
+  <!-- Nút Xem thêm -->
+  <button class="mt-10 px-6 py-2 border border-blue-500 text-blue-500 rounded-full hover:bg-blue-50">
+    Xem thêm
+  </button>
+</section>

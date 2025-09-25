@@ -5,14 +5,14 @@
       class="relative flex flex-col w-full py-5 mx-auto bg-white lg:items-center lg:justify-between lg:flex-row lg:px-6">
       <div class="flex flex-row items-center justify-between lg:justify-start">
         <a href="/" class="text-black inline-flex items-center gap-3">
-          <img width="125" src="/logo.svg" alt="logo" />
+          <img width="200" src="/logomg-01.png" alt="logo" />
         
         </a>
         <button
           @click="open = !open"
           :aria-expanded="open.toString()"
           aria-controls="main-navigation"
-          aria-label="Toggle navigation menu"
+          aria-label="Bật/Tắt menu điều hướng"
           class="inline-flex items-center justify-center p-2 text-base-400 hover:text-black focus:outline-none focus:text-black lg:hidden">
           <svg
             :class="{'rotate-90': open}"
@@ -43,31 +43,24 @@
         class="flex-col items-center flex-grow gap-4 lg:gap-8 flex overflow-hidden lg:pb-0 lg:flex lg:justify-end lg:h-auto lg:flex-row">
         <a
           class="text-sm text-black transition duration-300 hover:text-blue-600 lg:ml-auto"
-          href="/#features">
-          Features
+          href="/">
+          Sản phẩm
         </a>
         <a
           href="/"
           class="text-sm text-black transition duration-300 hover:text-blue-600 relative">
-          Updates
-          <span
-            class="bg-red-500 ms-1 text-white text-[10px] px-2 py-1 rounded-full">
-            NEW
-          </span>
+          Bảng giá
         </a>
         <a
           href="/"
           class="text-sm text-black transition duration-300 hover:text-blue-600 relative">
-          Changelog
-          <sup
-            class="ml-1 inline-block mt-1 w-1.5 h-1.5 bg-green-500 rounded-full">
-          </sup>
+          Liên hệ
         </a>
 
         <a
-          href="/faq"
+          href="/"
           class="text-sm text-black transition duration-300 hover:text-blue-600 relative">
-          Faq
+          Blog
         </a>
 
         <div class="inline-flex items-center gap-2 list-none py-px lg:ml-auto">
@@ -75,13 +68,13 @@
             href="https://app.oriagent.com/install"
               target="_blank"
             class="flex items-center justify-center transition-all duration-200 focus:ring-2 focus:outline-none text-base-500 bg-white hover:text-white ring-1 ring-base-200 focus:ring-blue-500 h-8 px-4 py-2 text-xs font-medium rounded-md hover:bg-blue-500">
-            Sign up
+            Đăng ký
           </a>
           <a
             href="https://app.oriagent.com/signin"
               target="_blank"
             class="flex items-center justify-center transition-all duration-200 ring-1 focus:ring-2 ring-base-100 focus:outline-none text-base-700 bg-base-50 hover:bg-white focus:ring-base-500/50 h-8 px-4 py-2 text-xs font-medium rounded-md">
-            Log in
+            Đăng nhập
           </a>
         </div>
       </nav>

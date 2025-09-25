@@ -3,46 +3,46 @@
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-12">
       <div class="text-center lg:text-left">
         <p class="text-xl leading-tight tracking-tight sm:text-2xl md:text-3xl capitalize lg:text-4xl font-semibold text-base-900 lg:text-balance">
-          Frequently asked questions
+          Các câu hỏi thường gặp
         </p>
         <p class="text-base leading-normal mt-4 text-base-500 font-medium">
-          Answers to commonly asked questions about our platform
+          Giải đáp những câu hỏi phổ biến về nền tảng của chúng tôi
         </p>
       </div>
       <div x-data="{ activeAccordion: '', setActiveAccordion(id) { this.activeAccordion = (this.activeAccordion == id) ? '' : id } }" class="relative w-full mx-auto font-normal lg:col-span-2">
 
         <template x-for="(faq, index) in [
           {
-            q: 'What is Oriagent?',
-            a: 'Oriagent is a no-code platform that lets you easily build and deploy AI Agents for sales, customer support, and task automation — without writing a single line of code.'
+            q: 'Oriagent là gì?',
+            a: 'Oriagent là nền tảng không cần code giúp bạn dễ dàng tạo và triển khai AI Agent cho bán hàng, hỗ trợ khách hàng và tự động hóa công việc — mà không cần viết một dòng code nào.'
           },
           {
-            q: 'Do I need to know how to code to use Oriagent?',
-            a: 'Not at all. Oriagent is built for non-technical users. You can create an AI Agent in minutes using a simple drag-and-drop interface — no coding required.'
+            q: 'Tôi có cần biết lập trình để sử dụng Oriagent không?',
+            a: 'Hoàn toàn không. Oriagent được thiết kế cho người không chuyên kỹ thuật. Bạn có thể tạo AI Agent trong vài phút bằng giao diện kéo-thả đơn giản — không cần lập trình.'
           },
           {
-            q: 'Can the AI Agent learn from my own documents?',
-            a: 'Yes. You can upload PDFs, paste text, link to websites, or connect your Google Drive. Oriagent will train the AI Agent based on your custom content.'
+            q: 'AI Agent có thể học từ tài liệu của tôi không?',
+            a: 'Có. Bạn có thể tải lên PDF, dán văn bản, liên kết tới website hoặc kết nối Google Drive. Oriagent sẽ huấn luyện AI Agent dựa trên nội dung tùy chỉnh của bạn.'
           },
           {
-            q: 'What platforms can Oriagent integrate with?',
-            a: 'Oriagent supports integration with websites, Facebook Messenger, Telegram, Zalo (coming soon), and internal systems via API or Webhooks.'
+            q: 'Oriagent có thể tích hợp với những nền tảng nào?',
+            a: 'Oriagent hỗ trợ tích hợp với website, Facebook Messenger, Telegram, Zalo (sắp ra mắt), và các hệ thống nội bộ thông qua API hoặc Webhooks.'
           },
           {
-            q: 'What languages does the AI Agent support?',
-            a: 'Oriagent AI Agents support multiple languages including English, Vietnamese, Spanish, German, French, and more. You can set a preferred language or let the AI auto-detect.'
+            q: 'AI Agent hỗ trợ những ngôn ngữ nào?',
+            a: 'AI Agent của Oriagent hỗ trợ nhiều ngôn ngữ bao gồm Tiếng Anh, Tiếng Việt, Tiếng Tây Ban Nha, Tiếng Đức, Tiếng Pháp và nhiều hơn nữa. Bạn có thể chọn ngôn ngữ ưa thích hoặc để AI tự nhận diện.'
           },
           {
-            q: 'Where is my data stored?',
-            a: 'Your data is stored securely in encrypted cloud infrastructure, compliant with global standards like GDPR and ISO27001.'
+            q: 'Dữ liệu của tôi được lưu ở đâu?',
+            a: 'Dữ liệu của bạn được lưu trữ an toàn trong hạ tầng đám mây mã hóa, tuân thủ các tiêu chuẩn toàn cầu như GDPR và ISO27001.'
           },
           {
-            q: 'Can I try Oriagent for free?',
-            a: 'Yes. Oriagent offers a free trial that gives access to essential features so you can build and launch your first AI Agent quickly.'
+            q: 'Tôi có thể dùng thử Oriagent miễn phí không?',
+            a: 'Có. Oriagent cung cấp bản dùng thử miễn phí cho phép truy cập các tính năng cơ bản để bạn có thể tạo và triển khai AI Agent đầu tiên một cách nhanh chóng.'
           },
           {
-            q: 'How is Oriagent different from other AI chatbot tools?',
-            a: 'Oriagent emphasizes fast deployment, no-code simplicity, private knowledge training, and a focus on small & medium businesses. You can go live in 5–10 minutes.'
+            q: 'Oriagent khác gì so với các công cụ chatbot AI khác?',
+            a: 'Oriagent tập trung vào triển khai nhanh, giao diện không cần code, huấn luyện kiến thức riêng tư, và hỗ trợ doanh nghiệp nhỏ & vừa. Bạn có thể đưa sản phẩm vào hoạt động trong 5–10 phút.'
           }
         ]" :key="index">
           <div x-data="{ id: $id('accordion') }" :class="{ 'text-black': activeAccordion==id, 'text-zinc-600 hover:text-accent-500': activeAccordion!=id }" class="cursor-pointer group">

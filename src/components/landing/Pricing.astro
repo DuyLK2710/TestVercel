@@ -3,46 +3,17 @@
     class="mx-auto w-full lg:px-24 max-w-7xl md:px-12 items-center px-8 py-24">
     <div class="max-w-xl text-center mx-auto">
       <p class="text-sm leading-normal font-bold uppercase text-accent-600">
-        ai agent platform
+        Xây dựng AI Agent no-code
       </p>
       <h2
         class="text-xl leading-tight tracking-tight sm:text-2xl md:text-3xl capitalize lg:text-4xl mt-4 font-semibold text-base-900 lg:text-balance">
-        Equip your business
+            Trang bị sức mạnh cho doanh nghiệp bạn
+
       </h2>
       <p
         class="text-base leading-normal mt-4 text-base-500 font-medium lg:text-balance">
-        Choose a plan that works the best for you and your team.
+        Hãy chọn gói phù hợp nhất cho bạn và đội ngũ của bạn.
       </p>
-      <div
-        aria-labelledby="pricing-toggle"
-        class="w-full relative mt-8 ring-1 ring-base-200 ring-offset-2 bg-white overflow-hidden justify-center gap-4 mx-auto lg:mx-0 inline-flex p-1 rounded-md max-w-52 shadow z-0">
-        <!-- Monthly Pricing Button: Sets 'duration' to 'monthly' when clicked -->
-        <!-- Sliding background -->
-        <div
-          class="absolute inset-0 bg-base-50 rounded-md transition-transform duration-200 ease-in-out"
-          :class="duration === 'monthly' ? 'w-1/2 translate-x-0' : 'w-1/2 translate-x-full'">
-        </div>
-        <!-- Monthly Pricing Button -->
-        <button
-          id="monthly-pricing-button"
-          class="relative flex items-center justify-center w-full px-2 h-6 text-xs font-medium focus:outline-none transition-colors duration-300 z-10"
-          :class="duration === 'monthly' ? 'text-accent-600' : 'text-base-500 hover:text-accent-500'"
-          @click="duration = 'monthly'"
-          type="button"
-          :aria-pressed="duration === 'monthly'">
-          Monthly
-        </button>
-        <!-- Annual Pricing Button -->
-        <button
-          id="annual-pricing-button"
-          class="relative flex items-center justify-center w-full px-2 h-6 text-xs font-medium focus:outline-none transition-colors duration-300 z-10"
-          :class="duration === 'annual' ? 'text-accent-600' : 'text-base-500 hover:text-accent-500'"
-          @click="duration = 'annual'"
-          type="button"
-          :aria-pressed="duration === 'annual'">
-          Annual
-        </button>
-      </div>
     </div>
     <div
       class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 mt-12 mx-auto">
@@ -55,16 +26,13 @@
               <div>
                 <h3
                   class="text-lg leading-normal sm:text-xl md:text-2xl font-medium text-base-900">
-                  Core
+                  GÓI CÁ NHÂN
                 </h3>
-                <p class="text-base leading-normal font-medium text-base-500">
-                  For individuals
-                </p>
               </div>
             </div>
             <p class="text-base leading-normal font-medium text-base-500">
-              This subscription tier caters to individuals and hobbyists seeking
-              features.
+              Dành cho cá nhân, học sinh, sinh viên và những người mới quen làm việc với AI Agent
+              Tính năng.
             </p>
           </div>
         </div>
@@ -72,13 +40,13 @@
           <p
             class="font-semibold flex lg:text-3xl items-baseline text-2xl tracking-tighter text-base-900">
             <span
-              data-monthly="$29.00"
+              data-monthly="200,000đ"
               data-annual="$19.00"
               x-text="$el.dataset[duration]">
             </span>
             <span
               class="text-sm font-normal font-sans tracking-normal text-base-500">
-              <span x-show="duration === 'monthly'">/month</span>
+              <span x-show="duration === 'monthly'">/tháng</span>
               <span x-show="duration === 'annual'" style="display: none">
                 /annually
               </span>
@@ -88,14 +56,11 @@
             <a
               href="https://www.arrowhitech.com/contact-us/"
               class="flex items-center justify-center transition-all duration-200 focus:ring-2 focus:outline-none text-base-500 bg-white hover:text-accent-500 ring-1 ring-base-200 focus:ring-accent-500 h-9 px-4 py-2 text-sm font-medium rounded-md w-full">
-              Get Started
+              MUA NGAY
             </a>
           </div>
           <div class="mt-8">
-            <p
-              class="text-sm leading-normal font-medium uppercase text-base-500">
-              Core plan includes:
-            </p>
+            
             <ul class="flex flex-col mt-4 gap-y-3 text-base-500" role="list">
               <li class="flex items-center gap-2">
                 <svg
@@ -110,7 +75,7 @@
                   <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
                   <path d="M5 12l5 5l10 -10"></path>
                 </svg>
-                <span class="text-base leading-normal">Unlimited members</span>
+                <span class="text-base leading-normal">1.000.000 Token members</span>
               </li>
               <li class="flex items-center gap-2">
                 <svg
@@ -125,7 +90,7 @@
                   <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
                   <path d="M5 12l5 5l10 -10"></path>
                 </svg>
-                <span class="text-base leading-normal">1 Team</span>
+                <span class="text-base leading-normal">Hỗ trợ kỹ thuật qua Document</span>
               </li>
               <li class="flex items-center gap-2">
                 <svg
@@ -140,7 +105,7 @@
                   <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
                   <path d="M5 12l5 5l10 -10"></path>
                 </svg>
-                <span class="text-base leading-normal">50 issues</span>
+                <span class="text-base leading-normal">Dữ liệu lưu trữ: 2GB</span>
               </li>
               <li class="flex items-center gap-2">
                 <svg
@@ -156,7 +121,7 @@
                   <path d="M5 12l5 5l10 -10"></path>
                 </svg>
                 <span class="text-base leading-normal">
-                  Slack, GitHub, and API access
+                  Nhật ký lịch sử: 1 tháng
                 </span>
               </li>
               <li class="flex items-center gap-2">
@@ -173,7 +138,7 @@
                   <path d="M5 12l5 5l10 -10"></path>
                 </svg>
                 <span class="text-base leading-normal">
-                  Basic reporting tools
+                  Số lượng AI tạo ra: 3
                 </span>
               </li>
               <li class="flex items-center gap-2">
@@ -189,7 +154,7 @@
                   <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
                   <path d="M5 12l5 5l10 -10"></path>
                 </svg>
-                <span class="text-base leading-normal">Community support</span>
+                <span class="text-base leading-normal">Số lượng page tích hợp: Không hỗ trợ</span>
               </li>
               <li class="flex items-center gap-2">
                 <svg
@@ -205,7 +170,24 @@
                   <path d="M5 12l5 5l10 -10"></path>
                 </svg>
                 <span class="text-base leading-normal">
-                  Basic customization options
+                  Số lượng phần mềm CRM tích hợp: Không hỗ trợ
+                </span>
+              </li>
+              <li class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="icon icon-tabler icons-tabler-outline icon-tabler-circle-check size-4">
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                  <path d="M5 12l5 5l10 -10"></path>
+                </svg>
+                <span class="text-base leading-normal">
+                  Chi phí khởi tạo: Miễn phí
                 </span>
               </li>
             </ul>
@@ -222,20 +204,16 @@
               <div>
                 <h3
                   class="text-lg leading-normal sm:text-xl md:text-2xl font-medium text-white">
-                  Momentum
+                  GÓI DOANH NGHIỆP
                 </h3>
-                <p class="text-base leading-normal font-medium text-base-200">
-                  For startups
-                </p>
               </div>
               <span
-                class="inline-flex items-center font-medium relative text-base-700 bg-base-50 px-2.5 py-1 text-xs rounded-md">
-                Popular
+                class="inline-flex items-center font-medium relative text-base-700 bg-base-50 px-2.5 py-1 text-xs rounded-md whitespace-nowrap">
+                Phổ biến
               </span>
             </div>
             <p class="text-base leading-normal font-medium text-base-200">
-              Tailored for expanding businesses, this tier offers advanced tools
-              and analytics.
+              Dành cho doanh nghiệp vừa và nhỏ, cần AI agent chuyên nghiệp.
             </p>
           </div>
         </div>
@@ -243,13 +221,13 @@
           <p
             class="font-semibold flex lg:text-3xl items-baseline text-2xl tracking-tighter text-white">
             <span
-              data-monthly="$49.00"
+              data-monthly="2,369,000đ"
               data-annual="$39.00"
               x-text="$el.dataset[duration]">
             </span>
             <span
               class="text-sm font-normal font-sans tracking-normal text-white/50">
-              <span x-show="duration === 'monthly'">/month</span>
+              <span x-show="duration === 'monthly'">/tháng</span>
               <span x-show="duration === 'annual'" style="display: none">
                 /annually
               </span>
@@ -259,14 +237,10 @@
             <a
               href="https://www.arrowhitech.com/contact-us/"
               class="flex items-center justify-center transition-all duration-200 focus:ring-2 focus:outline-none text-base-500 bg-white hover:text-accent-500 ring-1 ring-base-200 focus:ring-accent-500 h-9 px-4 py-2 text-sm font-medium rounded-md w-full">
-              Get Started
+              MUA NGAY
             </a>
           </div>
           <div class="mt-8">
-            <p
-              class="text-sm leading-normal font-medium uppercase text-base-200">
-              Momentum plan includes:
-            </p>
             <ul class="flex flex-col mt-4 gap-y-3 text-base-200" role="list">
               <li class="flex items-center gap-2">
                 <svg
@@ -281,7 +255,7 @@
                   <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
                   <path d="M5 12l5 5l10 -10"></path>
                 </svg>
-                <span class="text-base leading-normal">Unlimited teams</span>
+                <span class="text-base leading-normal">Hỗ trợ support 1-1</span>
               </li>
               <li class="flex items-center gap-2">
                 <svg
@@ -297,7 +271,7 @@
                   <path d="M5 12l5 5l10 -10"></path>
                 </svg>
                 <span class="text-base leading-normal">
-                  Private teams and guests
+                  1.000.000.000 Token (1 tỷ)
                 </span>
               </li>
               <li class="flex items-center gap-2">
@@ -313,7 +287,7 @@
                   <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
                   <path d="M5 12l5 5l10 -10"></path>
                 </svg>
-                <span class="text-base leading-normal">Insights</span>
+                <span class="text-base leading-normal">Hỗ trợ kỹ thuật qua Video, Document, AI Support</span>
               </li>
               <li class="flex items-center gap-2">
                 <svg
@@ -329,7 +303,7 @@
                   <path d="M5 12l5 5l10 -10"></path>
                 </svg>
                 <span class="text-base leading-normal">
-                  Custom branding options
+                  Dữ liệu lưu trữ: 10GB
                 </span>
               </li>
               <li class="flex items-center gap-2">
@@ -346,7 +320,7 @@
                   <path d="M5 12l5 5l10 -10"></path>
                 </svg>
                 <span class="text-base leading-normal">
-                  Collaboration tools
+                  Nhật ký lịch sử: Không giới hạn
                 </span>
               </li>
               <li class="flex items-center gap-2">
@@ -362,7 +336,52 @@
                   <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
                   <path d="M5 12l5 5l10 -10"></path>
                 </svg>
-                <span class="text-base leading-normal">Mobile app access</span>
+                <span class="text-base leading-normal">Số lượng AI tạo ra: Không giới hạn</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="icon icon-tabler icons-tabler-outline icon-tabler-circle-check size-4">
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                  <path d="M5 12l5 5l10 -10"></path>
+                </svg>
+                <span class="text-base leading-normal">Số lượng page tích hợp: 10</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="icon icon-tabler icons-tabler-outline icon-tabler-circle-check size-4">
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                  <path d="M5 12l5 5l10 -10"></path>
+                </svg>
+                <span class="text-base leading-normal">Số lượng phần mềm CRM tích hợp: 1</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="icon icon-tabler icons-tabler-outline icon-tabler-circle-check size-4">
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                  <path d="M5 12l5 5l10 -10"></path>
+                </svg>
+                <span class="text-base leading-normal">Chi phí khởi tạo: Miễn phí</span>
               </li>
             </ul>
           </div>
@@ -378,16 +397,12 @@
               <div>
                 <h3
                   class="text-lg leading-normal sm:text-xl md:text-2xl font-medium text-white">
-                  Growth
+                  GÓI TẬP ĐOÀN LỚN
                 </h3>
-                <p class="text-base leading-normal font-medium text-base-200">
-                  For corporates
-                </p>
               </div>
             </div>
             <p class="text-base leading-normal font-medium text-base-200">
-              Designed for established businesses, providing comprehensive
-              tools.
+              Giải pháp tùy chỉnh cho doanh nghiệp lớn với nhu cầu AI phức tạp.
             </p>
           </div>
         </div>
@@ -395,29 +410,20 @@
           <p
             class="font-semibold flex lg:text-3xl items-baseline text-2xl tracking-tighter text-white">
             <span
-              data-monthly="$99.00"
-              data-annual="$79.00"
+              data-monthly="Liên hệ"
               x-text="$el.dataset[duration]">
-            </span>
-            <span
-              class="text-sm font-normal font-sans tracking-normal text-accent-100">
-              <span x-show="duration === 'monthly'">/month</span>
-              <span x-show="duration === 'annual'" style="display: none">
-                /annually
-              </span>
             </span>
           </p>
           <div class="w-full mt-4">
             <a
               href="https://www.arrowhitech.com/contact-us/"
               class="flex items-center justify-center transition-all duration-200 focus:ring-2 focus:outline-none text-base-500 bg-white hover:text-accent-500 ring-1 ring-base-200 focus:ring-accent-500 h-9 px-4 py-2 text-sm font-medium rounded-md w-full">
-              Get Started
+              LIÊN HỆ NGAY
             </a>
           </div>
           <div class="mt-8">
             <p
               class="text-sm leading-normal font-medium uppercase text-base-200">
-              Growth plan includes:
             </p>
             <ul class="flex flex-col mt-4 gap-y-3 text-base-200" role="list">
               <li class="flex items-center gap-2">
@@ -433,7 +439,7 @@
                   <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
                   <path d="M5 12l5 5l10 -10"></path>
                 </svg>
-                <span class="text-base leading-normal">Unlimited members</span>
+                <span class="text-base leading-normal">Token: Không giới hạn</span>
               </li>
               <li class="flex items-center gap-2">
                 <svg
@@ -448,7 +454,7 @@
                   <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
                   <path d="M5 12l5 5l10 -10"></path>
                 </svg>
-                <span class="text-base leading-normal">Advanced analytics</span>
+                <span class="text-base leading-normal">Hỗ trợ kỹ thuật qua đội ngũ chuyên gia 24/7</span>
               </li>
               <li class="flex items-center gap-2">
                 <svg
@@ -463,7 +469,7 @@
                   <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
                   <path d="M5 12l5 5l10 -10"></path>
                 </svg>
-                <span class="text-base leading-normal">Priority support</span>
+                <span class="text-base leading-normal">Dữ liệu lưu trữ: Tùy chỉnh theo nhu cầu</span>
               </li>
               <li class="flex items-center gap-2">
                 <svg
@@ -479,7 +485,7 @@
                   <path d="M5 12l5 5l10 -10"></path>
                 </svg>
                 <span class="text-base leading-normal">
-                  Custom API integration
+                  Nhật ký lịch sử: Không giới hạn
                 </span>
               </li>
               <li class="flex items-center gap-2">
@@ -495,7 +501,7 @@
                   <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
                   <path d="M5 12l5 5l10 -10"></path>
                 </svg>
-                <span class="text-base leading-normal">Unlimited storage</span>
+                <span class="text-base leading-normal">Số lượng AI tạo ra: Không giới hạn</span>
               </li>
               <li class="flex items-center gap-2">
                 <svg
@@ -510,7 +516,67 @@
                   <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
                   <path d="M5 12l5 5l10 -10"></path>
                 </svg>
-                <span class="text-base leading-normal">Enhanced security</span>
+                <span class="text-base leading-normal">Số lượng page tích hợp: Không giới hạn</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="icon icon-tabler icons-tabler-outline icon-tabler-circle-check size-4">
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                  <path d="M5 12l5 5l10 -10"></path>
+                </svg>
+                <span class="text-base leading-normal">Tích hợp thêm các hệ thống quản lý doanh nghiệp (ERP, HRM, v.v.)</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="icon icon-tabler icons-tabler-outline icon-tabler-circle-check size-4">
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                  <path d="M5 12l5 5l10 -10"></path>
+                </svg>
+                <span class="text-base leading-normal">Chi phí khởi tạo: Thỏa thuận</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="icon icon-tabler icons-tabler-outline icon-tabler-circle-check size-4">
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                  <path d="M5 12l5 5l10 -10"></path>
+                </svg>
+                <span class="text-base leading-normal">Quyền lợi đặc biệt: Giải pháp tùy chỉnh theo nhu cầu doanh nghiệp</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="icon icon-tabler icons-tabler-outline icon-tabler-circle-check size-4">
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                  <path d="M5 12l5 5l10 -10"></path>
+                </svg>
+                <span class="text-base leading-normal">Số lượng page tích hợp: Không giới hạn</span>
               </li>
             </ul>
           </div>
